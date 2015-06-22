@@ -6,7 +6,9 @@ Following is the Module diagram followed by a brief explanation about these modu
 
 * User-Interface (UI): The UI is a client side application that will just a query as a string from the user and then retrieve the results for that query. In communicates with other modules through query strings only.
 
-* N-Gram Generator: This module creates a N-Gram hierarchy out of the query inserted by the user in UI. This hierarchy is very important as it allows us to check for each and every possible combination of words in the UI query making the system more reliable and efficient.
+* N-Gram Generator: This module creates a N-Gram hierarchy out of the query inserted by the user in UI. This hierarchy is very important as it allows us to check for each and every possible combination of words in the UI query making the system more reliable and efficient. Following diagram shows how the hierarchy is formed for the query "birthplace bill gates wife".
+
+![NGram hierarchy for the query "birthplace bill gates wife"](https://sites.google.com/site/dbpediaimages/_/rsrc/1427476828842/home/Untitled.png)
 
 * Importer: This consists of further submodules of Apache Jena and Neo4j. This module deals with starting of graph database(gdb) server, managing it and creation of nodes in that gdb from the specified rdf files in turtle format. Jena handles the rdf files and provide triples to the Neo4j which then creates nodes out of those triples. It interacts with other packages through only rdf filenames and the gdb service that it has started.
 
