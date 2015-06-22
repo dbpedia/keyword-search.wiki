@@ -14,5 +14,5 @@ Following is the Module diagram followed by a brief explanation about these modu
 
 * Propagator: Propagator further contains two submodules:
   1. Initializer: Initializer as the name suggests, performs the task of activating the initial nodes generated from the mappings for the input query. It sets the activations scores and colors in the form of intervals for those nodes and make it ready for propagation in next step.
-  2. Propagator: This is where all magic happens. Propagator spreads the activations scores and the colors set off by initializer on the whole graph database of resources until the  and return the final list in descending order of relevance.
+  2. Propagator: This is where all magic happens. Propagator spreads the activations scores and the colors set off by initializer on the whole graph database of resources until the spreading diminishes and return the final list in descending order of relevance.
 
