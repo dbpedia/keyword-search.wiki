@@ -1,0 +1,4 @@
+This projects works on improvised spreading activation mechanism to make it more scalable and adaptive.
+Following is the Module diagram followed by a brief explanation about these modules and their working:
+
+![Module Diagram for Keyword-Search](https://f4ceca6c-a-62cb3a1a-s-sites.googlegroups.com/site/dbpediaimages/dbpediawiki/keywordsearch.jpeg?attachauth=ANoY7cqZMXfTaKPERYYm7_yU2J5t2Ch4MIUu-UvVcq51DOXyyDvZkmkz2yKeQWArqIPjhvHvfYdEyru3uhPtRkSibncqxDYwzzvfEA4Vb_WFUo3aKP9otG8KR67Bd8I7jTEXFDarSOnsEriB5nY1KqLMwPO_J0TMSB4eheA64GGyfziUEG8iRFltajpAVgGrmK9ZLMxiRFbKpjmM0XmO8uq0KDA3lG-Hv_pWzvm1I3RidKN0FGuGiBU%3D&attredirects=0)
