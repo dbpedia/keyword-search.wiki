@@ -4,7 +4,7 @@ Following is the Module diagram followed by a brief explanation about these modu
 
 ![Module Diagram for Keyword-Search](https://f4ceca6c-a-62cb3a1a-s-sites.googlegroups.com/site/dbpediaimages/dbpediawiki/keywordsearch.jpeg?attachauth=ANoY7cqZMXfTaKPERYYm7_yU2J5t2Ch4MIUu-UvVcq51DOXyyDvZkmkz2yKeQWArqIPjhvHvfYdEyru3uhPtRkSibncqxDYwzzvfEA4Vb_WFUo3aKP9otG8KR67Bd8I7jTEXFDarSOnsEriB5nY1KqLMwPO_J0TMSB4eheA64GGyfziUEG8iRFltajpAVgGrmK9ZLMxiRFbKpjmM0XmO8uq0KDA3lG-Hv_pWzvm1I3RidKN0FGuGiBU%3D&attredirects=0)
 
-* User-Interface (UI): The UI is a client side application that will just a query as a string from the user and then retrieve the results for that query. In communicates with other modules through query strings only.
+* User-Interface (UI): The UI is a client side application that will take just a query as a string from the user and then retrieve the results for that query. It communicates with other modules through query strings only.
 
 * N-Gram Generator: This module creates a N-Gram hierarchy out of the query inserted by the user in UI. This hierarchy is very important as it allows us to check for each and every possible combination of words in the UI query making the system more reliable and efficient. Following diagram shows how the hierarchy is formed for the query "birthplace bill gates wife".
 
